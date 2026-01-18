@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walter Chacon Solis - Senior Software Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #e6edf3;
+            background-color: #0d1117;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #30363d;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        header h2 {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+
+        .contact-info {
+            margin-top: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            opacity: 0.9;
+            transition: opacity 0.3s;
+        }
+
+        .contact-info a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #ffffff;
+            border-bottom: 3px solid #30363d;
+            padding-bottom: 0.5rem;
+        }
+
+        .summary {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #8b949e;
+            margin-bottom: 2rem;
+        }
+
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .tech-category {
+            background: #161b22;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #ffffff;
+        }
+
+        .tech-category h4 {
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .tech-category p {
+            color: #8b949e;
+            font-size: 0.95rem;
+        }
+
+        .experience-item {
+            margin-bottom: 2.5rem;
+            padding: 1.5rem;
+            background: #161b22;
+            border-radius: 8px;
+            border-left: 4px solid #ffffff;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .experience-header h4 {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .company {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .date {
+            color: #8b949e;
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .experience-item ul {
+            margin-left: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .experience-item li {
+            margin-bottom: 0.75rem;
+            color: #8b949e;
+        }
+
+        .tech-used {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #c9d1d9;
+            font-weight: 500;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .skill-category {
+            background: #161b22;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .skill-category h4 {
+            color: #ffffff;
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .skill-category p {
+            color: #8b949e;
+            font-size: 0.95rem;
+        }
+
+        .education-item {
+            background: #161b22;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #ffffff;
+        }
+
+        .education-item h4 {
+            color: #ffffff;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .education-details {
+            color: #8b949e;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            background: #161b22;
+            color: #8b949e;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 1px solid #30363d;
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header h2 {
+                font-size: 1.2rem;
+            }
+
+            .contact-info {
+                display: flex;
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .contact-info a {
+                margin: 0;
+            }
+
+            .experience-header {
+                flex-direction: column;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Walter Rafael Chacon Solis</h1>
+        <h2>Senior Software Engineer</h2>
+        <p>Address: Heredia, Costa Rica</p>
+        <div class="contact-info">
+            <a href="tel:70121165">Phone: (506) 70121165</a>
+            <a href="mailto:debianw@gmail.com">	Email: debianw@gmail.com</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="summary">
+            <h3>Professional Summary</h3>
+            <p class="summary">
+                Experienced Senior Software Engineer specializing in full-stack development. Dedicated to delivering high-quality solutions and fostering collaboration as a positive team member.
+            </p>
+
+            <div class="tech-stack">
+                <div class="tech-category">
+                    <h4>Backend</h4>
+                    <p>NodeJs, NestJs, GraphQL, TypeORM</p>
+                </div>
+                <div class="tech-category">
+                    <h4>Frontend</h4>
+                    <p>React, React Native, NextJs, Zustand, React Query</p>
+                </div>
+                <div class="tech-category">
+                    <h4>Database</h4>
+                    <p>PostgreSQL, MySQL, MongoDB</p>
+                </div>
+                <div class="tech-category">
+                    <h4>Cloud</h4>
+                    <p>AWS</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h3>Experience</h3>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Senior Software Engineer</h4>
+                        <p class="company">18Techs</p>
+                    </div>
+                    <span class="date">Apr 2013  Present</span>
+                </div>
+                <ul>
+                    <li>Implemented a web app and backend services to help clinicians track blood infusions and integrate with external EMRs such as Sevocity for importing appointments and submitting patient sessions.</li>
+                    <p class="tech-used">Backend: NodeJs, NestJs, Serverless, PostgreSQL | Frontend: React, SWR, Tailwind</p>
+
+                    <li>Developed and maintained a SaaS multi-tenant Point of Sale platform for laundries (<a href="https://darkpos.com" target="_blank" style="color: #ffffff; text-decoration: underline;">darkpos.com</a>).</li>
+                    <p class="tech-used">Backend: NodeJs, Mercurius GraphQL, MongoDB | Frontend: React, Tailwind, React Query</p>
+
+                    <li>Built a Mobile app and backend microservices for connecting users with electric vehicles offered as amenities by <a href="https://envoythere.com" target="_blank" style="color: #ffffff; text-decoration: underline;">envoythere.com</a>.</li>
+                    <p class="tech-used">Backend: NodeJs, Express, MySQL | Frontend: React Native, React, Material UI</p>
+
+                    <li>Developed a robust full-stack foreclosure platform facilitating property sales across multiple US counties.</li>
+                    <p class="tech-used">Backend: NodeJs, Express, MongoDB | Frontend: React Native</p>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Javascript Engineer</h4>
+                        <p class="company">Enforce Global</p>
+                    </div>
+                    <span class="date">Oct 2011  Apr 2013</span>
+                </div>
+                <ul>
+                    <li>Developed a hybrid mobile app for security officers to manage tasks, replacing the legacy PDA Application.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Front End Developer</h4>
+                        <p class="company">The Hangar Interactive</p>
+                    </div>
+                    <span class="date">Apr 2011  Sep 2011</span>
+                </div>
+                <ul>
+                    <li>Developed HTML5 templates and jQuery plugins for CitiBank's front-end.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Front End Developer</h4>
+                        <p class="company">Digital Arbor</p>
+                    </div>
+                    <span class="date">Sep 2009  Mar 2011</span>
+                </div>
+                <ul>
+                    <li>Developed HTML5 templates and jQuery plugins for companies like Intel and Sony.</li>
+                    <li>Created the e-commerce front end for Ralph Lauren.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Front End Developer</h4>
+                        <p class="company">avVenta Worldwide</p>
+                    </div>
+                    <span class="date">Sep 2008  Sep 2009</span>
+                </div>
+                <ul>
+                    <li>Built websites and templates for various clients using HTML5, jQuery, and JavaScript modules.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Web Developer</h4>
+                        <p class="company">VacationCity Inc</p>
+                    </div>
+                    <span class="date">Apr 2005  Sep 2008</span>
+                </div>
+                <ul>
+                    <li>Developed multiple modules for the company's website using PHP and MySQL.</li>
+                    <li>Managed deployment of servers hosting the platform on Linux VPS.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div>
+                        <h4>Web Developer</h4>
+                        <p class="company">Latin University</p>
+                    </div>
+                    <span class="date">Apr 2005  Sep 2008</span>
+                </div>
+                <ul>
+                    <li>Developed a virtual campus to connect students and teachers, enabling chat, assignments, and classroom creation.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h3>Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Programming Languages</h4>
+                    <p>JavaScript, TypeScript</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Web Development</h4>
+                    <p>React, React Native, Redux, NodeJs, NestJs, Express</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Cloud Services</h4>
+                    <p>AWS, Serverless</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Databases</h4>
+                    <p>PostgreSQL, MySQL, MongoDB</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools & Technologies</h4>
+                    <p>Docker, GraphQL, Mercurius</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h3>Education</h3>
+            <div class="education-item">
+                <h4>Bachelor's in Systems Engineering</h4>
+                <p class="education-details">Latin University | Jan 2000  Jan 2003</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Walter Rafael Chacon Solis. All rights reserved.</p>
+    </footer>
+</body>
+</html>
